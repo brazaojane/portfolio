@@ -202,7 +202,7 @@
 
             <section class="case-section">
               <h3>03 — Solução desenvolvida</h3>
-              <p>Uma aplicação centraliza o preenchimento e o encaminhamento das informações necessárias ao cadastro.</p>
+              <p>A aplicação centraliza o preenchimento e a validação dos dados de credenciamento. O sistema encaminha automaticamente as informações por e-mail a todos os destinatários configurados, facilitando a comunicação entre os setores envolvidos.</p>
             </section>
 
             <section class="case-section">
@@ -219,24 +219,18 @@
 
             <section class="case-section">
               <h3>05 — Arquitetura e funcionamento</h3>
-              <p>Preenchimento do formulário → Organização das informações → Encaminhamento do cadastro.</p>
+              <p>Preenchimento do formulário → Validação das informações → Organização dos dados → Envio aos destinatários configurados.</p>
               <figure>
                 <!-- Adicione assets/sipar-arquitetura.webp e substitua a reserva por:
-                <img class="case-image" src="assets/sipar-arquitetura.webp" alt="Fluxo atual do preenchimento ao encaminhamento do cadastro." loading="lazy">
+                <img class="case-image" src="assets/sipar-arquitetura.webp" alt="Fluxo de preenchimento, validação, organização e envio aos destinatários configurados." loading="lazy">
                 -->
                 <div class="case-placeholder" aria-hidden="true">Diagrama de arquitetura</div>
-                <figcaption>Fluxo atual do preenchimento ao encaminhamento do cadastro.</figcaption>
+                <figcaption>Fluxo de credenciamento, do formulário ao envio automático para os destinatários configurados.</figcaption>
               </figure>
             </section>
 
             <section class="case-section">
-              <h3>06 — Evolução planejada</h3>
-              <p>A melhoria prevista é encaminhar automaticamente os cadastros ao e-mail do representante comercial correspondente.</p>
-              <p>Fluxo planejado: seleção do representante → identificação do destinatário → encaminhamento automático.</p>
-            </section>
-
-            <section class="case-section">
-              <h3>07 — Competências demonstradas</h3>
+              <h3>06 — Competências demonstradas</h3>
               <div class="tags"><span>Desenvolvimento web</span><span>Digitalização de processos</span><span>Formulários</span><span>Validação de informações</span><span>Automação de processos</span><span>Regras de negócio</span></div>
             </section>
           </div>
@@ -470,8 +464,8 @@
           </div>
           <div class="card__body">
             <h4>Hand Tracking</h4>
-            <p>Experimento de visão computacional que rastreia pontos das mãos e conta dedos em tempo real.</p>
-            <div class="tags"><span>Visão computacional</span><span>Processamento de imagens</span><span>Rastreamento de pontos</span><span>Lógica algorítmica</span><span>Processamento em tempo real</span></div>
+            <p>Aplicação desktop de visão computacional para rastreamento de mãos e contagem de dedos em tempo real, com interface gráfica personalizada, indicadores dinâmicos e processamento em segundo plano.</p>
+            <div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>PySide6</span><span>NumPy</span></div>
           </div>
         </article>
         <dialog id="modal-hand-tracking" class="case-dialog" aria-labelledby="hand-tracking-title">
@@ -483,59 +477,102 @@
               <p class="case-eyebrow">01 — Visão geral</p>
               <h2 id="hand-tracking-title">Hand Tracking</h2>
               <p class="case-subtitle">Projeto pessoal</p>
-              <p>Experimento de visão computacional voltado ao rastreamento dos pontos das mãos e à contagem de dedos em tempo real.</p>
+              <p>Aplicação desktop de visão computacional que detecta e rastreia até duas mãos simultaneamente. A contagem de dedos em tempo real usa pontos de referência anatômicos das mãos.</p>
             </section>
 
             <section class="case-section">
               <h3>02 — Objetivo do projeto</h3>
-              <p>Explorar o processamento de imagens, o rastreamento de pontos e a interpretação de informações visuais em tempo real.</p>
+              <p>Transformar um algoritmo experimental em uma aplicação interativa para explorar visão computacional, processamento de imagens, desenvolvimento desktop e organização de software.</p>
             </section>
 
             <section class="case-section">
               <h3>03 — Solução desenvolvida</h3>
-              <p>A aplicação identifica e acompanha pontos das mãos e realiza a contagem de dedos.</p>
+              <ul>
+                <li>Captura de vídeo em tempo real e rastreamento de até duas mãos, com identificação da lateralidade e de 21 pontos de referência (landmarks) por mão.</li>
+                <li>Contagem por mão e total de até 10 dedos, com monitoramento de quadros por segundo (FPS).</li>
+                <li>Controles para iniciar e interromper a câmera e alternar a exibição dos landmarks.</li>
+                <li>Tratamento de falhas de captura e liberação dos recursos da câmera.</li>
+              </ul>
             </section>
 
             <section class="case-section">
-              <h3>04 — Arquitetura e funcionamento</h3>
-              <p>Captura de imagem → Processamento visual → Rastreamento dos pontos da mão → Contagem de dedos → Exibição dos resultados.</p>
+              <h3>04 — Interface gráfica</h3>
+              <p>A interface desktop foi desenvolvida com PySide6 e estilizada com Qt Style Sheets (QSS). A estética cyber discreta se inspira em interfaces de monitoramento tecnológico.</p>
+              <ul>
+                <li>Tema grafite com detalhes em verde e ciano e moldura HUD na prévia da webcam.</li>
+                <li>Indicadores dinâmicos com valores em tipografia monoespaçada e indicador LIVE durante a captura.</li>
+                <li>Controles interativos e layout redimensionável.</li>
+              </ul>
               <figure>
-                <!-- Adicione assets/hand-tracking-arquitetura.webp e substitua a reserva por:
-                <img class="case-image" src="assets/hand-tracking-arquitetura.webp" alt="Fluxo conceitual da captura da imagem à exibição da contagem." loading="lazy">
+                <!-- Adicione assets/hand-tracking-interface.webp e substitua a reserva por:
+                <img class="case-image" src="assets/hand-tracking-interface.webp" alt="Interface grafite com prévia da webcam, indicadores dinâmicos e controles." loading="lazy">
                 -->
-                <div class="case-placeholder" aria-hidden="true">Diagrama de funcionamento</div>
-                <figcaption>Fluxo conceitual da captura da imagem à exibição da contagem.</figcaption>
+                <div class="case-placeholder" aria-hidden="true">Interface desktop</div>
+                <figcaption>Interface desktop do Hand Tracking com prévia da webcam e indicadores de captura.</figcaption>
               </figure>
             </section>
 
             <section class="case-section">
-              <h3>05 — Demonstração</h3>
+              <h3>05 — Arquitetura de software</h3>
+              <p>A arquitetura modular separa a lógica de visão computacional, a captura de vídeo, a contagem de dedos e a interface gráfica. O processamento roda em segundo plano com QThread, mantendo a interface responsiva durante a captura e a análise das imagens.</p>
+              <p>Webcam → OpenCV → MediaPipe → Contagem de dedos → Qt Signals → Interface PySide6.</p>
+              <figure>
+                <!-- Adicione assets/hand-tracking-arquitetura.webp e substitua a reserva por:
+                <img class="case-image" src="assets/hand-tracking-arquitetura.webp" alt="Fluxo da webcam até a interface PySide6, com processamento em segundo plano." loading="lazy">
+                -->
+                <div class="case-placeholder" aria-hidden="true">Diagrama de funcionamento</div>
+                <figcaption>Fluxo conceitual da captura de vídeo à atualização da interface por sinais Qt.</figcaption>
+              </figure>
+            </section>
+
+            <section class="case-section">
+              <h3>06 — Privacidade</h3>
+              <p>A aplicação processa as imagens localmente, em memória, sem armazenar gravações ou transmitir dados a servidores externos.</p>
+            </section>
+
+            <section class="case-section">
+              <h3>07 — Qualidade e testes</h3>
+              <p>Sete testes automatizados passaram, cobrindo a lógica de contagem, a atualização dos indicadores, a alternância dos landmarks, o gerenciamento da câmera e o tratamento de falhas simuladas. A aplicação também foi executada e testada localmente.</p>
+            </section>
+
+            <section class="case-section">
+              <h3>08 — Limitações conhecidas</h3>
+              <p>A contagem baseada nas coordenadas dos landmarks pode variar com a inclinação da mão, a oclusão dos dedos e a posição do polegar. Uma evolução futura poderá testar comparações por ângulos articulares para melhorar a robustez da contagem.</p>
+            </section>
+
+            <section class="case-section">
+              <h3>09 — Demonstração</h3>
               <div class="case-figures">
                 <figure>
                   <!-- Adicione assets/hand-tracking-demonstracao.webp e substitua a reserva por:
-                  <img class="case-image" src="assets/hand-tracking-demonstracao.webp" alt="Registro visual do rastreamento dos pontos das mãos." loading="lazy">
+                  <img class="case-image" src="assets/hand-tracking-demonstracao.webp" alt="Rastreamento dos pontos da mão na prévia da webcam." loading="lazy">
                   -->
                   <div class="case-placeholder" aria-hidden="true">Imagem da execução</div>
-                  <figcaption>Registro visual do rastreamento dos pontos das mãos.</figcaption>
+                  <figcaption>Landmarks sobrepostos à prévia durante a execução.</figcaption>
                 </figure>
                 <figure>
-                  <!-- Adicione assets/hand-tracking-demo.mp4 e substitua a reserva por:
-                  <video class="case-image" src="assets/hand-tracking-demo.mp4" controls preload="metadata" aria-label="Vídeo da execução"></video>
+                  <!-- Adicione assets/hand-tracking-duas-maos.webp e substitua a reserva por:
+                  <img class="case-image" src="assets/hand-tracking-duas-maos.webp" alt="Prévia com duas mãos rastreadas e contagens por mão e total." loading="lazy">
                   -->
-                  <div class="case-placeholder" aria-hidden="true">Vídeo da execução</div>
-                  <figcaption>Demonstração planejada do rastreamento e da contagem em tempo real.</figcaption>
+                  <div class="case-placeholder" aria-hidden="true">Rastreamento de duas mãos</div>
+                  <figcaption>Rastreamento simultâneo de duas mãos com contagem individual e total.</figcaption>
                 </figure>
               </div>
+              <figure>
+                <!-- Adicione assets/hand-tracking-demo.mp4 e substitua a reserva por:
+                <video class="case-image" src="assets/hand-tracking-demo.mp4" controls preload="metadata" aria-label="Demonstração em vídeo do Hand Tracking."></video>
+                -->
+                <div class="case-placeholder" aria-hidden="true">Vídeo da execução</div>
+                <figcaption>Demonstração da interface e da contagem de dedos em tempo real.</figcaption>
+              </figure>
             </section>
 
             <section class="case-section">
-              <h3>06 — Evolução planejada</h3>
-              <p>Uma interface gráfica própria está prevista para organizar a visualização do rastreamento e a apresentação dos resultados.</p>
-            </section>
-
-            <section class="case-section">
-              <h3>07 — Competências demonstradas</h3>
-              <div class="tags"><span>Visão computacional</span><span>Processamento de imagens</span><span>Rastreamento de pontos</span><span>Lógica algorítmica</span><span>Processamento em tempo real</span></div>
+              <h3>10 — Tecnologias e competências</h3>
+              <h4>Tecnologias</h4>
+              <div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>PySide6</span><span>NumPy</span></div>
+              <h4>Competências</h4>
+              <div class="tags"><span>Visão computacional</span><span>Desenvolvimento desktop</span><span>Processamento de imagens</span><span>Programação concorrente</span><span>Multithreading</span><span>Arquitetura modular</span><span>Separação de responsabilidades</span><span>Testes automatizados</span><span>Gerenciamento de recursos</span><span>Tratamento de exceções</span></div>
             </section>
           </div>
         </dialog>
