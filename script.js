@@ -33,15 +33,6 @@ filtros.forEach(botao => {
   });
 });
 
-// Formulário de contato (front-end apenas — conecte a um backend ou serviço de e-mail)
-const form = document.getElementById('contactForm');
-const status = document.getElementById('formStatus');
-
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
-  status.textContent = 'Mensagem pronta para envio — conecte este formulário a um backend ou serviço como Formspree/EmailJS.';
-  form.reset();
-});
 // Estudos de caso
 const caseDialogs = document.querySelectorAll('.case-dialog');
 
@@ -76,4 +67,36 @@ document.querySelectorAll('.case-card').forEach(card => {
   dialog.addEventListener('close', () => {
     trigger.focus({ preventScroll: true });
   });
+});
+
+// Ampliação das capturas do Clube VG
+const clubeVgViewer = document.getElementById('clube-vg-viewer');
+const clubeVgViewerImage = clubeVgViewer.querySelector('img');
+const clubeVgViewerTitle = document.getElementById('clube-vg-viewer-title');
+const clubeVgViewerCaption = document.getElementById('clube-vg-viewer-caption');
+let clubeVgZoomTrigger;
+
+document.querySelectorAll('#modal-clube-vg .clube-vg-zoom').forEach(button => {
+  button.addEventListener('click', () => {
+    const thumbnail = button.querySelector('img');
+    const caption = button.closest('figure').querySelector('figcaption');
+    clubeVgZoomTrigger = button;
+    clubeVgViewerTitle.textContent = caption.querySelector('strong').textContent;
+    clubeVgViewerCaption.textContent = caption.querySelector('span').textContent;
+    clubeVgViewerImage.src = thumbnail.src;
+    clubeVgViewerImage.width = Number(thumbnail.getAttribute('width'));
+    clubeVgViewerImage.height = Number(thumbnail.getAttribute('height'));
+    clubeVgViewer.showModal();
+    clubeVgViewerImage.parentElement.scrollTo(0, 0);
+  });
+});
+
+clubeVgViewer.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  event.preventDefault();
+  clubeVgViewer.close();
+});
+
+clubeVgViewer.addEventListener('close', () => {
+  clubeVgZoomTrigger.focus({ preventScroll: true });
 });

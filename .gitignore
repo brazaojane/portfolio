@@ -1,0 +1,14 @@
+# Local source material
+/materiais/
+*.pdf
+
+# Only reviewed public assets may be added from this directory.
+/assets/*
+!/assets/clube-vg-admin.webp
+!/assets/clube-vg-vendedor.webp
+!/assets/clube-vg-cadastro.webp
+!/assets/clube-vg-apuracao.webp
+!/assets/clube-vg-historico.webp
+!/assets/clube-vg-ranking.webp
+!/assets/clube-vg-gestao-resgates.webp
+!/assets/clube-vg-historico-resgates.webp
