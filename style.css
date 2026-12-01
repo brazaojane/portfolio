@@ -556,26 +556,26 @@ html:has(.case-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 
 #modal-clube-vg .clube-vg-confidentiality { font-size: 0.8rem; }
 
-.clube-vg-gallery { padding: 0; }
+.case-gallery { padding: 0; }
 
-.clube-vg-gallery + .clube-vg-gallery { margin-top: 1.5rem; }
+.case-gallery + .case-gallery { margin-top: 1.5rem; }
 
-.clube-vg-gallery h4 { margin-bottom: 0.65rem; }
+.case-gallery h4 { margin-bottom: 0.65rem; }
 
-.clube-vg-gallery-grid {
+.case-gallery-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.85rem;
 }
 
-.clube-vg-shot {
+.case-shot {
   margin: 0;
   padding: 0.65rem;
   border: 1px solid var(--border);
   border-radius: 12px;
 }
 
-.clube-vg-zoom {
+.case-zoom {
   display: grid;
   place-items: center;
   width: 100%;
@@ -588,24 +588,24 @@ html:has(.case-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   cursor: zoom-in;
 }
 
-.clube-vg-zoom img {
+.case-zoom img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
 
-.clube-vg-zoom:hover,
-.clube-vg-zoom:focus-visible { border-color: var(--lilac); }
+.case-zoom:hover,
+.case-zoom:focus-visible { border-color: var(--lilac); }
 
-.clube-vg-zoom:focus-visible { outline: 2px solid var(--lilac); outline-offset: 2px; }
+.case-zoom:focus-visible { outline: 2px solid var(--lilac); outline-offset: 2px; }
 
-.clube-vg-shot figcaption strong,
-.clube-vg-shot figcaption span { display: block; }
+.case-shot figcaption strong,
+.case-shot figcaption span { display: block; }
 
-.clube-vg-shot figcaption strong { color: var(--text); }
+.case-shot figcaption strong { color: var(--text); }
 
-#clube-vg-viewer {
+#case-viewer {
   position: fixed;
   inset: 0;
   width: min(96vw, 104rem);
@@ -620,9 +620,9 @@ html:has(.case-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   border-radius: 12px;
 }
 
-#clube-vg-viewer::backdrop { background: rgba(10, 6, 12, 0.88); }
+#case-viewer::backdrop { background: rgba(10, 6, 12, 0.88); }
 
-.clube-vg-viewer-header {
+.case-viewer-header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -631,31 +631,30 @@ html:has(.case-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   margin-bottom: 0.75rem;
 }
 
-.clube-vg-viewer-image {
+.case-viewer-image {
   max-height: 68dvh;
   overflow: auto;
   background: #121d37;
   border-radius: 8px;
 }
 
-.clube-vg-viewer-image img {
+.case-viewer-image img {
   display: block;
-  width: 100%;
-  min-width: 64rem;
-  max-width: none;
+  width: auto;
+  min-width: min(64rem, attr(width px, 1024px));
+  max-width: max(100%, min(64rem, attr(width px, 1024px)));
+  margin-inline: auto;
   height: auto;
 }
 
-#clube-vg-viewer-caption {
+#case-viewer-caption {
   margin-top: 0.65rem;
   color: var(--text-muted);
   font-size: 0.85rem;
 }
 
 @media (max-width: 560px) {
-  .clube-vg-gallery-grid { grid-template-columns: minmax(0, 1fr); }
+  .case-gallery-grid { grid-template-columns: minmax(0, 1fr); }
 }
-
-.case-dialog .case-figures[hidden] { display: none; }
 
 .case-dialog:not(#modal-clube-vg) .case-content { overflow-wrap: anywhere; }

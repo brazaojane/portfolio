@@ -107,7 +107,7 @@
             <h3>03 — Solução desenvolvida</h3>
             <p>A plataforma oferece interfaces distintas para participantes e administradores, do registro e da aprovação da venda ao acompanhamento dos resgates.</p>
             <ul>
-              <li>Cadastro, autenticação e controle de acesso por perfil.</li>
+              <li>Cadastro, autenticação, recuperação de senha e controle de acesso por perfil.</li>
               <li>Registro de vendas e upload de notas fiscais.</li>
               <li>Histórico de vendas e acompanhamento da pontuação.</li>
               <li>Gestão, auditoria e validação administrativa dos registros.</li>
@@ -124,58 +124,93 @@
               <li class="clube-vg-status-canceled">Cancelado</li>
             </ul>
             <p class="clube-vg-confidentiality">Alguns dados foram ocultados por confidencialidade.</p>
-            <section class="clube-vg-gallery">
+            <section class="case-gallery">
+              <h4>Autenticação e cadastro</h4>
+              <div class="case-gallery-grid">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Acesso à conta">
+                    <img src="assets/clube-vg-login.webp" alt="" width="505" height="850" loading="lazy">
+                  </button>
+                  <figcaption><strong>Acesso à conta</strong><span>Entrada com CPF, CNPJ ou e-mail e senha, com opção de recuperação de senha.</span></figcaption>
+                </figure>
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Criação da conta">
+                    <img src="assets/clube-vg-cadastro-etapa1.webp" alt="" width="495" height="891" loading="lazy">
+                  </button>
+                  <figcaption><strong>Criação da conta</strong><span>Primeira etapa do cadastro, com dados do vendedor e da empresa parceira.</span></figcaption>
+                </figure>
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Finalização da primeira etapa">
+                    <img src="assets/clube-vg-cadastro-etapa1-final.webp" alt="" width="495" height="599" loading="lazy">
+                  </button>
+                  <figcaption><strong>Finalização da primeira etapa</strong><span>Confirmação da senha, verificação de segurança e envio da solicitação de criação da conta.</span></figcaption>
+                </figure>
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Confirmação por e-mail">
+                    <img src="assets/clube-vg-cadastro-etapa1-alerta.webp" alt="" width="685" height="534" loading="lazy">
+                  </button>
+                  <figcaption><strong>Confirmação por e-mail</strong><span>A interface orienta o vendedor a abrir o link enviado por e-mail para continuar o cadastro.</span></figcaption>
+                </figure>
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Envio do documento">
+                    <img src="assets/clube-vg-cadastro-etapa2.webp" alt="" width="405" height="755" loading="lazy">
+                  </button>
+                  <figcaption><strong>Envio do documento</strong><span>Segunda etapa, com envio de RG ou CNH e aceite dos termos para solicitar aprovação.</span></figcaption>
+                </figure>
+              </div>
+            </section>
+            <section class="case-gallery">
               <h4>Interface do participante</h4>
-              <div class="clube-vg-gallery-grid">
-                <figure class="clube-vg-shot">
-                  <button class="clube-vg-zoom" type="button" aria-haspopup="dialog" aria-controls="clube-vg-viewer" aria-label="Ampliar: Dashboard do participante">
+              <div class="case-gallery-grid">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Dashboard do participante">
                     <img src="assets/clube-vg-vendedor.webp" alt="" width="1601" height="802" loading="lazy">
                   </button>
                   <figcaption><strong>Dashboard do participante</strong><span>Acompanha a pontuação, as vendas pendentes e canceladas e a evolução mensal.</span></figcaption>
                 </figure>
-                <figure class="clube-vg-shot">
-                  <button class="clube-vg-zoom" type="button" aria-haspopup="dialog" aria-controls="clube-vg-viewer" aria-label="Ampliar: Cadastro de vendas">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Cadastro de vendas">
                     <img src="assets/clube-vg-cadastro.webp" alt="" width="1601" height="638" loading="lazy">
                   </button>
                   <figcaption><strong>Cadastro de vendas</strong><span>Registra número da nota, valor, data da venda e anexo da nota fiscal.</span></figcaption>
                 </figure>
-                <figure class="clube-vg-shot">
-                  <button class="clube-vg-zoom" type="button" aria-haspopup="dialog" aria-controls="clube-vg-viewer" aria-label="Ampliar: Histórico de vendas">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Histórico de vendas">
                     <img src="assets/clube-vg-historico.webp" alt="" width="1601" height="310" loading="lazy">
                   </button>
                   <figcaption><strong>Histórico de vendas</strong><span>Mostra as vendas registradas e seus respectivos status.</span></figcaption>
                 </figure>
-                <figure class="clube-vg-shot">
-                  <button class="clube-vg-zoom" type="button" aria-haspopup="dialog" aria-controls="clube-vg-viewer" aria-label="Ampliar: Histórico de resgates">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Histórico de resgates">
                     <img src="assets/clube-vg-historico-resgates.webp" alt="" width="1601" height="469" loading="lazy">
                   </button>
                   <figcaption><strong>Histórico de resgates</strong><span>Mostra o estado das solicitações e a confirmação de entrega.</span></figcaption>
                 </figure>
               </div>
             </section>
-            <section class="clube-vg-gallery">
+            <section class="case-gallery">
               <h4>Interface administrativa</h4>
-              <div class="clube-vg-gallery-grid">
-                <figure class="clube-vg-shot">
-                  <button class="clube-vg-zoom" type="button" aria-haspopup="dialog" aria-controls="clube-vg-viewer" aria-label="Ampliar: Dashboard administrativo">
+              <div class="case-gallery-grid">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Dashboard administrativo">
                     <img src="assets/clube-vg-admin.webp" alt="" width="1601" height="799" loading="lazy">
                   </button>
                   <figcaption><strong>Dashboard administrativo</strong><span>Reúne indicadores e gráficos de desempenho com filtros por período.</span></figcaption>
                 </figure>
-                <figure class="clube-vg-shot">
-                  <button class="clube-vg-zoom" type="button" aria-haspopup="dialog" aria-controls="clube-vg-viewer" aria-label="Ampliar: Apuração de vendas">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Apuração de vendas">
                     <img src="assets/clube-vg-apuracao.webp" alt="" width="1601" height="591" loading="lazy">
                   </button>
                   <figcaption><strong>Apuração de vendas</strong><span>Lista as vendas pendentes para visualização da nota fiscal, aprovação ou cancelamento.</span></figcaption>
                 </figure>
-                <figure class="clube-vg-shot">
-                  <button class="clube-vg-zoom" type="button" aria-haspopup="dialog" aria-controls="clube-vg-viewer" aria-label="Ampliar: Ranking e participantes">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Ranking e participantes">
                     <img src="assets/clube-vg-ranking.webp" alt="" width="1601" height="593" loading="lazy">
                   </button>
                   <figcaption><strong>Ranking e participantes</strong><span>Compara o desempenho e permite gerenciar o status dos participantes.</span></figcaption>
                 </figure>
-                <figure class="clube-vg-shot">
-                  <button class="clube-vg-zoom" type="button" aria-haspopup="dialog" aria-controls="clube-vg-viewer" aria-label="Ampliar: Gestão de resgates">
+                <figure class="case-shot">
+                  <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Gestão de resgates">
                     <img src="assets/clube-vg-gestao-resgates.webp" alt="" width="1601" height="701" loading="lazy">
                   </button>
                   <figcaption><strong>Gestão de resgates</strong><span>Exibe as solicitações e os pontos reservados, com ações para confirmar a entrega ou cancelar.</span></figcaption>
@@ -188,6 +223,9 @@
             <h3>05 — Arquitetura de dados</h3>
             <p>O Supabase integra o frontend ao PostgreSQL, que relaciona usuários e vendas, e ao Supabase Storage, que guarda as notas fiscais. Os registros de vendas servem de base para consultas e para a atualização dos indicadores.</p>
             <p>O vendedor registra a venda e envia a nota fiscal. Os dados da venda ficam no PostgreSQL e o documento no Supabase Storage. A auditoria administrativa atualiza o status e a pontuação exibidos no dashboard.</p>
+            <h4>Autenticação e cadastro</h4>
+            <p>O Clube VG utiliza Supabase Auth. O vendedor acessa a conta com CPF, CNPJ ou e-mail e senha. O cadastro começa com os dados do vendedor e da empresa parceira. Após confirmar o e-mail, o vendedor envia RG ou CNH e aceita os termos para solicitar a aprovação do cadastro.</p>
+            <p>A recuperação de senha começa na opção “Esqueci minha senha”, na tela de login.</p>
             <h4>Fluxo de resgates</h4>
             <p>A solicitação de resgate reserva os pontos e atualiza o saldo disponível do participante. Na gestão de resgates, a equipe administrativa pode confirmar a entrega ou cancelar a solicitação. A confirmação efetiva o débito dos pontos reservados. O cancelamento libera os pontos para o saldo disponível. O participante acompanha o status e a confirmação de entrega no histórico.</p>
             <p>As políticas de acesso controlam as operações de leitura e escrita no banco de dados e no armazenamento de acordo com as permissões de cada perfil.</p>
@@ -223,21 +261,21 @@
           </section>
         </div>
       </dialog>
-      <dialog id="clube-vg-viewer" aria-labelledby="clube-vg-viewer-title" aria-describedby="clube-vg-viewer-caption">
-        <div class="clube-vg-viewer-header">
-          <h3 id="clube-vg-viewer-title"></h3>
+      <dialog id="case-viewer" aria-labelledby="case-viewer-title" aria-describedby="case-viewer-caption">
+        <div class="case-viewer-header">
+          <h3 id="case-viewer-title"></h3>
           <form method="dialog">
             <button class="case-close" type="submit" autofocus>Fechar imagem <span aria-hidden="true">×</span></button>
           </form>
         </div>
-        <div class="clube-vg-viewer-image" tabindex="0" aria-label="Captura ampliada com rolagem">
+        <div class="case-viewer-image" tabindex="0" aria-label="Captura ampliada com rolagem">
           <img alt="">
         </div>
-        <p id="clube-vg-viewer-caption"></p>
+        <p id="case-viewer-caption"></p>
       </dialog>
         <article class="card case-card">
           <div class="card__image" style="--from:#6C3CE9; --to:#0A0812;">
-            <!-- Insira a imagem autorizada em assets/sipar.webp e adicione um img com texto alternativo descritivo aqui. -->
+            <img src="assets/sipar-etapa1.webp" alt="" width="1014" height="959" loading="lazy">
             <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="modal-sipar">Ver estudo de caso<span class="case-sr-only"> — SIPAR — Sistema de Credenciamento de Parceiros</span></button>
           </div>
           <div class="card__body">
@@ -265,19 +303,47 @@
 
             <section class="case-section">
               <h3>03 — Solução desenvolvida</h3>
-              <p>A aplicação centraliza o preenchimento e a validação dos dados de credenciamento. O sistema encaminha automaticamente as informações por e-mail a todos os destinatários configurados, facilitando a comunicação entre os setores envolvidos.</p>
+              <p>A aplicação centraliza o preenchimento e a validação dos dados de credenciamento. A integração com <strong>Formspree</strong> encaminha automaticamente as informações por e-mail a todos os destinatários configurados, facilitando a comunicação entre os setores envolvidos.</p>
             </section>
 
             <section class="case-section">
               <h3>04 — Interface e experiência do usuário</h3>
               <p>O formulário organiza as informações em campos que orientam o preenchimento e simplificam o processo de credenciamento.</p>
-              <figure hidden>
-                <!-- Adicione assets/sipar-interface.webp e substitua a reserva por:
-                <img class="case-image" src="assets/sipar-interface.webp" alt="Interface de preenchimento do cadastro de parceiros comerciais." loading="lazy">
-                -->
-                <div class="case-placeholder" aria-hidden="true">Formulário de credenciamento</div>
-                <figcaption>Interface de preenchimento do cadastro de parceiros comerciais.</figcaption>
-              </figure>
+              <section class="case-gallery">
+                <h4>Formulário de credenciamento</h4>
+                <div class="case-gallery-grid">
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Dados da empresa">
+                      <img src="assets/sipar-etapa1.webp" alt="" width="1014" height="959" loading="lazy">
+                    </button>
+                    <figcaption><strong>Dados da empresa</strong><span>Identificação da empresa, informações de contato e área de atendimento.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Dados profissionais e sócios">
+                      <img src="assets/sipar-etapa2.webp" alt="" width="1063" height="625" loading="lazy">
+                    </button>
+                    <figcaption><strong>Dados profissionais e sócios</strong><span>Identificação do proprietário e indicação de participação societária.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Informações adicionais">
+                      <img src="assets/sipar-etapa3.webp" alt="" width="922" height="664" loading="lazy">
+                    </button>
+                    <figcaption><strong>Informações adicionais</strong><span>Perguntas sobre estrutura, veículos, colaboradores e autorizações comerciais.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Documentos da empresa">
+                      <img src="assets/sipar-etapa4.webp" alt="" width="1051" height="903" loading="lazy">
+                    </button>
+                    <figcaption><strong>Documentos da empresa</strong><span>Campos de anexos para a documentação solicitada no credenciamento.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Recebimento via Formspree">
+                      <img src="assets/sipar-recebimento-email.webp" alt="" width="896" height="636" loading="lazy">
+                    </button>
+                    <figcaption><strong>Recebimento via Formspree</strong><span>Exemplo de notificação por e-mail com os dados enviados pelo formulário, com informações ocultadas.</span></figcaption>
+                  </figure>
+                </div>
+              </section>
             </section>
 
             <section class="case-section">
@@ -300,7 +366,7 @@
         </dialog>
         <article class="card case-card">
           <div class="card__image" style="--from:#4CFFB3; --to:#6C3CE9;">
-            <!-- Insira a imagem autorizada em assets/ordens-de-servico.webp e adicione um img com texto alternativo descritivo aqui. -->
+            <img src="assets/os-ar-cliente.webp" alt="" width="1005" height="808" loading="lazy">
             <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="modal-ordens-de-servico">Ver estudo de caso<span class="case-sr-only"> — Sistema de Ordens de Serviço</span></button>
           </div>
           <div class="card__body">
@@ -334,22 +400,76 @@
             <section class="case-section">
               <h3>04 — Interface e experiência do usuário</h3>
               <p>Os formulários organizam os campos de preenchimento e estruturam os dados do atendimento para padronizar a apresentação das ordens de serviço.</p>
-              <div class="case-figures" hidden>
-                <figure hidden>
-                  <!-- Adicione assets/os-tv.webp e substitua a reserva por:
-                  <img class="case-image" src="assets/os-tv.webp" alt="Ordem de serviço utilizada nos atendimentos de televisores." loading="lazy">
-                  -->
-                  <div class="case-placeholder" aria-hidden="true">Ordem de serviço de televisores</div>
-                  <figcaption>Ordem de serviço utilizada nos atendimentos de televisores.</figcaption>
-                </figure>
-                <figure hidden>
-                  <!-- Adicione assets/os-ar-condicionado.webp e substitua a reserva por:
-                  <img class="case-image" src="assets/os-ar-condicionado.webp" alt="Ordem de serviço utilizada nos atendimentos de aparelhos de ar-condicionado." loading="lazy">
-                  -->
-                  <div class="case-placeholder" aria-hidden="true">Ordem de serviço de ar-condicionado</div>
-                  <figcaption>Ordem de serviço utilizada nos atendimentos de aparelhos de ar-condicionado.</figcaption>
-                </figure>
-              </div>
+              <section class="case-gallery">
+                <h4>Ordens de serviço de TVs</h4>
+                <div class="case-gallery-grid">
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Dados do atendimento">
+                      <img src="assets/os-tv-informacoes.webp" alt="" width="918" height="696" loading="lazy">
+                    </button>
+                    <figcaption><strong>Dados do atendimento</strong><span>Identificação da ordem, tipo de solicitação e itens do atendimento.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Relato técnico">
+                      <img src="assets/os-tv-relato.webp" alt="" width="940" height="757" loading="lazy">
+                    </button>
+                    <figcaption><strong>Relato técnico</strong><span>Campos para registrar a causa da falha, a correção e as pendências.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Dados da entrega">
+                      <img src="assets/os-tv-assinatura-entrega.webp" alt="" width="927" height="447" loading="lazy">
+                    </button>
+                    <figcaption><strong>Dados da entrega</strong><span>Registro do recebimento e preparação do documento para assinatura após a impressão.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Relatório de serviços emitido">
+                      <img src="assets/os-tv-pdf-1.webp" alt="" width="953" height="1348" loading="lazy">
+                    </button>
+                    <figcaption><strong>Relatório de serviços emitido</strong><span>Recorte da primeira página do PDF, com dados de teste, itens e relato técnico.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Comprovante de entrega emitido">
+                      <img src="assets/os-tv-pdf-2.webp" alt="" width="953" height="1348" loading="lazy">
+                    </button>
+                    <figcaption><strong>Comprovante de entrega emitido</strong><span>Recorte da segunda página do PDF, com campos de entrega e espaços para assinaturas.</span></figcaption>
+                  </figure>
+                </div>
+              </section>
+              <section class="case-gallery">
+                <h4>Ordens de serviço de ar-condicionado</h4>
+                <div class="case-gallery-grid">
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Cadastro do atendimento">
+                      <img src="assets/os-ar-cliente.webp" alt="" width="1005" height="808" loading="lazy">
+                    </button>
+                    <figcaption><strong>Cadastro do atendimento</strong><span>Campos de identificação e contato do cliente, nota fiscal e seleção do equipamento.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Dados da visita técnica">
+                      <img src="assets/os-ar-dados-os.webp" alt="" width="1005" height="826" loading="lazy">
+                    </button>
+                    <figcaption><strong>Dados da visita técnica</strong><span>Registro da ordem, do responsável, do problema e da solução aplicada.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Questionário técnico">
+                      <img src="assets/os-ar-questionario.webp" alt="" width="558" height="808" loading="lazy">
+                    </button>
+                    <figcaption><strong>Questionário técnico</strong><span>Checklist de verificação do equipamento e da instalação, com campo de observações.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Serviços executados">
+                      <img src="assets/os-ar-servicos.webp" alt="" width="995" height="312" loading="lazy">
+                    </button>
+                    <figcaption><strong>Serviços executados</strong><span>Registro de atividades, quantidades e valores com cálculo de subtotais e total.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Assinaturas e fotos da visita">
+                      <img src="assets/os-ar-assinaturas.webp" alt="" width="1005" height="905" loading="lazy">
+                    </button>
+                    <figcaption><strong>Assinaturas e fotos da visita</strong><span>Áreas de assinatura do cliente e do técnico e campos para anexar fotos do atendimento.</span></figcaption>
+                  </figure>
+                </div>
+              </section>
             </section>
 
             <section class="case-section">
@@ -372,7 +492,7 @@
         </dialog>
         <article class="card case-card">
           <div class="card__image" style="--from:#B98EFF; --to:#4B2E83;">
-            <!-- Insira a imagem autorizada em assets/sistema-de-comodato.webp e adicione um img com texto alternativo descritivo aqui. -->
+            <img src="assets/comodato-cadastro.webp" alt="" width="1020" height="884" loading="lazy">
             <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="modal-comodato">Ver estudo de caso<span class="case-sr-only"> — Sistema de Comodato</span></button>
           </div>
           <div class="card__body">
@@ -400,7 +520,7 @@
 
             <section class="case-section">
               <h3>03 — Solução desenvolvida</h3>
-              <p>A aplicação registra pedidos, aplica condições de venda, calcula valores e organiza as informações para encaminhamento.</p>
+              <p>A aplicação registra pedidos, aplica condições de venda, calcula valores e organiza as informações para encaminhamento. A integração com <strong>Formspree</strong> recebe os dados enviados pelo formulário.</p>
             </section>
 
             <section class="case-section">
@@ -409,22 +529,47 @@
                 <li>Formulários dinâmicos para selecionar produtos e condições de pagamento.</li>
                 <li>Organização dos comprovantes e apresentação do resumo do pedido.</li>
               </ul>
-              <div class="case-figures" hidden>
-                <figure hidden>
-                  <!-- Adicione assets/comodato-interface.webp e substitua a reserva por:
-                  <img class="case-image" src="assets/comodato-interface.webp" alt="Formulário de seleção de produtos e condições de pagamento." loading="lazy">
-                  -->
-                  <div class="case-placeholder" aria-hidden="true">Interface do pedido</div>
-                  <figcaption>Formulário de seleção de produtos e condições de pagamento.</figcaption>
-                </figure>
-                <figure hidden>
-                  <!-- Adicione assets/comodato-resumo.webp e substitua a reserva por:
-                  <img class="case-image" src="assets/comodato-resumo.webp" alt="Consolidação das informações necessárias ao encaminhamento." loading="lazy">
-                  -->
-                  <div class="case-placeholder" aria-hidden="true">Resumo do pedido</div>
-                  <figcaption>Consolidação das informações necessárias ao encaminhamento.</figcaption>
-                </figure>
-              </div>
+              <section class="case-gallery">
+                <h4>Fluxo do pedido</h4>
+                <div class="case-gallery-grid">
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Dados iniciais do pedido">
+                      <img src="assets/comodato-cadastro.webp" alt="" width="1020" height="884" loading="lazy">
+                    </button>
+                    <figcaption><strong>Dados iniciais do pedido</strong><span>Seleção do tipo de compra e preenchimento dos dados do vendedor e do destinatário.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Entrega ou retirada">
+                      <img src="assets/comodato-entrega-produtos.webp" alt="" width="1005" height="735" loading="lazy">
+                    </button>
+                    <figcaption><strong>Entrega ou retirada</strong><span>Seleção da modalidade de entrega ou retirada e inclusão de produtos.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Produtos e quantidades">
+                      <img src="assets/comodato-produtos.webp" alt="" width="1049" height="505" loading="lazy">
+                    </button>
+                    <figcaption><strong>Produtos e quantidades</strong><span>Seleção de modelos e controle das quantidades de cada item do pedido.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Condições de pagamento">
+                      <img src="assets/comodato-pagamento.webp" alt="" width="882" height="484" loading="lazy">
+                    </button>
+                    <figcaption><strong>Condições de pagamento</strong><span>Exemplo com duas formas de pagamento e cálculo do valor restante.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Comprovantes de pagamento">
+                      <img src="assets/comodato-anexos.webp" alt="" width="1030" height="176" loading="lazy">
+                    </button>
+                    <figcaption><strong>Comprovantes de pagamento</strong><span>Campos de anexos para as formas de pagamento selecionadas.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Resumo para envio">
+                      <img src="assets/comodato-resumo.webp" alt="" width="1060" height="389" loading="lazy">
+                    </button>
+                    <figcaption><strong>Resumo para envio</strong><span>Consolidação de produtos, condições de pagamento e modalidade de entrega antes do envio.</span></figcaption>
+                  </figure>
+                </div>
+              </section>
             </section>
 
             <section class="case-section">
@@ -451,7 +596,7 @@
             <section class="case-section">
               <h3>07 — Tecnologias e competências</h3>
               <h4>Tecnologias</h4>
-              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Formspree</span></div>
               <h4>Competências</h4>
               <div class="tags"><span>Manipulação do DOM</span><span>Formulários dinâmicos</span><span>Lógica de programação</span><span>Regras de negócio</span></div>
             </section>
@@ -466,7 +611,7 @@
       <div class="grid">
         <article class="card case-card">
           <div class="card__image" style="--from:#FF9ED2; --to:#4B2E83;">
-            <!-- Insira a imagem autorizada em assets/studyhub.webp e adicione um img com texto alternativo descritivo aqui. -->
+            <img src="assets/studyhub-grade.webp" alt="" width="1229" height="774" loading="lazy">
             <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="modal-studyhub">Ver estudo de caso<span class="case-sr-only"> — StudyHub</span></button>
           </div>
           <div class="card__body">
@@ -500,13 +645,35 @@
             <section class="case-section">
               <h3>04 — Interface e experiência do usuário</h3>
               <p>A organização visual e a interatividade orientam a experiência de estudo.</p>
-              <figure hidden>
-                <!-- Adicione assets/studyhub-interface.webp e substitua a reserva por:
-                <img class="case-image" src="assets/studyhub-interface.webp" alt="Organização visual da aplicação de estudo." loading="lazy">
-                -->
-                <div class="case-placeholder" aria-hidden="true">Interface do StudyHub</div>
-                <figcaption>Organização visual da aplicação de estudo.</figcaption>
-              </figure>
+              <section class="case-gallery">
+                <h4>Cronograma de estudos</h4>
+                <div class="case-gallery-grid">
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Estado inicial do cronograma">
+                      <img src="assets/studyhub-inicial.webp" alt="" width="1243" height="780" loading="lazy">
+                    </button>
+                    <figcaption><strong>Estado inicial do cronograma</strong><span>Grade semanal vazia e formulário para adicionar a primeira matéria.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Grade semanal preenchida">
+                      <img src="assets/studyhub-grade.webp" alt="" width="1229" height="774" loading="lazy">
+                    </button>
+                    <figcaption><strong>Grade semanal preenchida</strong><span>Sessões de estudo por dia, com cores por matéria e opções de ordenação.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Detalhe do painel lateral">
+                      <img src="assets/studyhub-painel.webp" alt="" width="290" height="740" loading="lazy">
+                    </button>
+                    <figcaption><strong>Detalhe do painel lateral</strong><span>Recorte da interface com cadastro de matérias, prioridades e indicadores da semana.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Resumo da semana">
+                      <img src="assets/studyhub-resumo.webp" alt="" width="1242" height="781" loading="lazy">
+                    </button>
+                    <figcaption><strong>Resumo da semana</strong><span>Visão da grade com total de horas, sessões, dias ativos e distribuição da carga por matéria.</span></figcaption>
+                  </figure>
+                </div>
+              </section>
             </section>
 
             <section class="case-section">
@@ -522,7 +689,7 @@
         </dialog>
         <article class="card case-card">
           <div class="card__image" style="--from:#4CFFB3; --to:#15111F;">
-            <!-- Insira a imagem autorizada em assets/hand-tracking.webp e adicione um img com texto alternativo descritivo aqui. -->
+            <img src="assets/hand-tracking-mao-direita.webp" alt="" width="1080" height="690" loading="lazy">
             <button class="case-open" type="button" aria-haspopup="dialog" aria-controls="modal-hand-tracking">Ver estudo de caso<span class="case-sr-only"> — Hand Tracking</span></button>
           </div>
           <div class="card__body">
@@ -566,13 +733,41 @@
                 <li>Indicadores dinâmicos com valores em tipografia monoespaçada e indicador LIVE durante a captura.</li>
                 <li>Controles interativos e layout redimensionável.</li>
               </ul>
-              <figure hidden>
-                <!-- Adicione assets/hand-tracking-interface.webp e substitua a reserva por:
-                <img class="case-image" src="assets/hand-tracking-interface.webp" alt="Interface grafite com prévia da webcam, indicadores dinâmicos e controles." loading="lazy">
-                -->
-                <div class="case-placeholder" aria-hidden="true">Interface desktop</div>
-                <figcaption>Interface desktop do Hand Tracking com prévia da webcam e indicadores de captura.</figcaption>
-              </figure>
+              <section class="case-gallery">
+                <h4>Capturas da interface desktop</h4>
+                <div class="case-gallery-grid">
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Estado inicial">
+                      <img src="assets/hand-tracking-inicial.webp" alt="" width="1079" height="682" loading="lazy">
+                    </button>
+                    <figcaption><strong>Estado inicial</strong><span>Interface com a câmera desligada e os indicadores em estado inicial.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Rastreamento da mão direita">
+                      <img src="assets/hand-tracking-mao-direita.webp" alt="" width="1080" height="690" loading="lazy">
+                    </button>
+                    <figcaption><strong>Rastreamento da mão direita</strong><span>Pontos de referência sobre a mão direita e contagem de cinco dedos nos indicadores.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Rastreamento da mão esquerda">
+                      <img src="assets/hand-tracking-mao-esquerda.webp" alt="" width="1079" height="686" loading="lazy">
+                    </button>
+                    <figcaption><strong>Rastreamento da mão esquerda</strong><span>Pontos de referência sobre a mão esquerda e contagem de cinco dedos nos indicadores.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Contagem de dois dedos">
+                      <img src="assets/hand-tracking-dois-dedos.webp" alt="" width="1080" height="685" loading="lazy">
+                    </button>
+                    <figcaption><strong>Contagem de dois dedos</strong><span>A interface indica uma mão detectada e dois dedos levantados.</span></figcaption>
+                  </figure>
+                  <figure class="case-shot">
+                    <button class="case-zoom" type="button" aria-haspopup="dialog" aria-controls="case-viewer" aria-label="Ampliar: Contagem de três dedos">
+                      <img src="assets/hand-tracking-tres-dedos.webp" alt="" width="1078" height="689" loading="lazy">
+                    </button>
+                    <figcaption><strong>Contagem de três dedos</strong><span>A interface indica uma mão detectada e três dedos levantados.</span></figcaption>
+                  </figure>
+                </div>
+              </section>
             </section>
 
             <section class="case-section">

@@ -1,6 +1,7 @@
 # Local source material
 /materiais/
 *.pdf
+*.zip
 
 # Only reviewed public assets may be added from this directory.
 /assets/*
@@ -12,3 +13,38 @@
 !/assets/clube-vg-ranking.webp
 !/assets/clube-vg-gestao-resgates.webp
 !/assets/clube-vg-historico-resgates.webp
+!/assets/clube-vg-cadastro-etapa1.webp
+!/assets/clube-vg-cadastro-etapa1-alerta.webp
+!/assets/clube-vg-cadastro-etapa1-final.webp
+!/assets/clube-vg-cadastro-etapa2.webp
+!/assets/clube-vg-login.webp
+!/assets/comodato-anexos.webp
+!/assets/comodato-cadastro.webp
+!/assets/comodato-entrega-produtos.webp
+!/assets/comodato-pagamento.webp
+!/assets/comodato-produtos.webp
+!/assets/comodato-resumo.webp
+!/assets/hand-tracking-dois-dedos.webp
+!/assets/hand-tracking-inicial.webp
+!/assets/hand-tracking-mao-direita.webp
+!/assets/hand-tracking-mao-esquerda.webp
+!/assets/hand-tracking-tres-dedos.webp
+!/assets/os-ar-assinaturas.webp
+!/assets/os-ar-cliente.webp
+!/assets/os-ar-dados-os.webp
+!/assets/os-ar-questionario.webp
+!/assets/os-ar-servicos.webp
+!/assets/os-tv-assinatura-entrega.webp
+!/assets/os-tv-informacoes.webp
+!/assets/os-tv-pdf-1.webp
+!/assets/os-tv-pdf-2.webp
+!/assets/os-tv-relato.webp
+!/assets/sipar-etapa1.webp
+!/assets/sipar-etapa2.webp
+!/assets/sipar-etapa3.webp
+!/assets/sipar-etapa4.webp
+!/assets/sipar-recebimento-email.webp
+!/assets/studyhub-grade.webp
+!/assets/studyhub-inicial.webp
+!/assets/studyhub-painel.webp
+!/assets/studyhub-resumo.webp

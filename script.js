@@ -69,34 +69,34 @@ document.querySelectorAll('.case-card').forEach(card => {
   });
 });
 
-// Ampliação das capturas do Clube VG
-const clubeVgViewer = document.getElementById('clube-vg-viewer');
-const clubeVgViewerImage = clubeVgViewer.querySelector('img');
-const clubeVgViewerTitle = document.getElementById('clube-vg-viewer-title');
-const clubeVgViewerCaption = document.getElementById('clube-vg-viewer-caption');
-let clubeVgZoomTrigger;
+// Ampliação das capturas dos estudos de caso
+const caseViewer = document.getElementById('case-viewer');
+const caseViewerImage = caseViewer.querySelector('img');
+const caseViewerTitle = document.getElementById('case-viewer-title');
+const caseViewerCaption = document.getElementById('case-viewer-caption');
+let caseZoomTrigger;
 
-document.querySelectorAll('#modal-clube-vg .clube-vg-zoom').forEach(button => {
+document.querySelectorAll('.case-dialog .case-zoom').forEach(button => {
   button.addEventListener('click', () => {
     const thumbnail = button.querySelector('img');
     const caption = button.closest('figure').querySelector('figcaption');
-    clubeVgZoomTrigger = button;
-    clubeVgViewerTitle.textContent = caption.querySelector('strong').textContent;
-    clubeVgViewerCaption.textContent = caption.querySelector('span').textContent;
-    clubeVgViewerImage.src = thumbnail.src;
-    clubeVgViewerImage.width = Number(thumbnail.getAttribute('width'));
-    clubeVgViewerImage.height = Number(thumbnail.getAttribute('height'));
-    clubeVgViewer.showModal();
-    clubeVgViewerImage.parentElement.scrollTo(0, 0);
+    caseZoomTrigger = button;
+    caseViewerTitle.textContent = caption.querySelector('strong').textContent;
+    caseViewerCaption.textContent = caption.querySelector('span').textContent;
+    caseViewerImage.src = thumbnail.src;
+    caseViewerImage.width = Number(thumbnail.getAttribute('width'));
+    caseViewerImage.height = Number(thumbnail.getAttribute('height'));
+    caseViewer.showModal();
+    caseViewerImage.parentElement.scrollTo(0, 0);
   });
 });
 
-clubeVgViewer.addEventListener('keydown', event => {
+caseViewer.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
   event.preventDefault();
-  clubeVgViewer.close();
+  caseViewer.close();
 });
 
-clubeVgViewer.addEventListener('close', () => {
-  clubeVgZoomTrigger.focus({ preventScroll: true });
+caseViewer.addEventListener('close', () => {
+  caseZoomTrigger.focus({ preventScroll: true });
 });
